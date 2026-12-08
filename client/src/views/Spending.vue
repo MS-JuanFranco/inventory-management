@@ -849,4 +849,25 @@ export default {
 .text-right {
   text-align: right;
 }
+
+/* Phones: one column (the 450px minmax is wider than the screen), wrap legends,
+   and let charts scroll inside their card instead of widening the page. */
+@media (max-width: 767px) {
+  .two-column-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .card {
+    min-width: 0;
+  }
+
+  .chart-legend {
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
+  }
+
+  .chart-container {
+    overflow-x: auto;
+  }
+}
 </style>

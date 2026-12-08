@@ -1268,4 +1268,17 @@ export default {
   transform: translateY(-1px);
   box-shadow: 0 2px 4px rgba(100, 116, 139, 0.3);
 }
+
+/* Phones: stack chart grids. minmax(0, 1fr) and min-width: 0 stop wide charts and tables
+   from widening the grid track; tables scroll inside .table-container instead of the page. */
+@media (max-width: 767px) {
+  .charts-grid,
+  .order-health-container {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .chart-card {
+    min-width: 0;
+  }
+}
 </style>

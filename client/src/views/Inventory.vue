@@ -225,19 +225,6 @@ export default {
 </script>
 
 <style scoped>
-.page-header {
-  margin-bottom: 1.5rem;
-}
-
-.page-header h2 {
-  margin-bottom: 0.25rem;
-}
-
-.page-header p {
-  color: #64748b;
-  font-size: 0.875rem;
-}
-
 .card-header {
   display: flex;
   justify-content: space-between;
@@ -317,17 +304,6 @@ export default {
   height: 18px;
 }
 
-.loading,
-.error {
-  padding: 2rem;
-  text-align: center;
-  color: #64748b;
-}
-
-.error {
-  color: #ef4444;
-}
-
 .clickable-row {
   cursor: pointer;
   transition: background-color 0.15s ease;
@@ -335,5 +311,13 @@ export default {
 
 .clickable-row:hover {
   background: #eff6ff !important;
+}
+
+/* Phones: the 300px search box plus the card title overflow 390px; let it fill the row */
+@media (max-width: 767px) {
+  .search-box {
+    min-width: 0;
+    width: 100%;
+  }
 }
 </style>

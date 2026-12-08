@@ -1,0 +1,77 @@
+/*
+ * Starter design tokens for the SaaS sidebar redesign.
+ * Map each value to the app's existing palette first; use these only to fill gaps.
+ * Spacing is a 4px scale. Use tokens in global styles; views may adopt them gradually.
+ */
+:root {
+  /* Surfaces */
+  --color-bg: #f8fafc;            /* page background */
+  --color-surface: #ffffff;       /* cards, topbar */
+  --color-surface-muted: #f1f5f9; /* table headers, hover */
+  --color-sidebar: #0f172a;       /* sidebar background (dark sidebar on light app) */
+  --color-sidebar-fg: #cbd5e1;
+  --color-sidebar-fg-strong: #ffffff;
+  --color-sidebar-hover: rgba(255, 255, 255, 0.06);
+  --color-sidebar-active: rgba(255, 255, 255, 0.1);
+
+  /* Borders */
+  --color-border: #e2e8f0;
+  --color-border-strong: #cbd5e1;
+
+  /* Text */
+  --color-text: #1e293b;
+  --color-text-strong: #0f172a;
+  --color-text-muted: #64748b;
+
+  /* Brand */
+  --color-primary: #2563eb;
+  --color-primary-hover: #1d4ed8;
+  --color-primary-soft: #eff6ff;
+
+  /* Status (fg / soft bg) */
+  --color-success: #047857;  --color-success-soft: #ecfdf5;
+  --color-info: #1d4ed8;     --color-info-soft: #eff6ff;
+  --color-warning: #b45309;  --color-warning-soft: #fffbeb;
+  --color-danger: #b91c1c;   --color-danger-soft: #fef2f2;
+
+  /* Spacing (4px base) */
+  --space-1: 0.25rem;  /* 4  */
+  --space-2: 0.5rem;   /* 8  */
+  --space-3: 0.75rem;  /* 12 */
+  --space-4: 1rem;     /* 16 */
+  --space-5: 1.25rem;  /* 20 */
+  --space-6: 1.5rem;   /* 24 */
+  --space-7: 2rem;     /* 32 */
+  --space-8: 3rem;     /* 48 */
+
+  /* Radius */
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-full: 999px;
+
+  /* Elevation */
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+  --shadow-md: 0 4px 12px rgba(15, 23, 42, 0.08);
+  --shadow-lg: 0 12px 32px rgba(15, 23, 42, 0.16);
+
+  /* Type */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 0.9375rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.5rem;
+  --text-2xl: 1.75rem;
+
+  /* Layout */
+  --sidebar-w: 248px;
+  --sidebar-w-collapsed: 72px;
+  --topbar-h: 64px;
+  --content-max: 1440px;
+  --transition-fast: 150ms ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --transition-fast: 0ms; }
+}
