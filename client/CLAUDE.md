@@ -7,7 +7,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with th
 ```bash
 # From client directory
 npm run dev
-# Runs on http://localhost:3000
+# Runs on http://localhost:3030
 ```
 
 ## Development Best Practices
@@ -345,6 +345,7 @@ watchDebounced(
 - ✅ Use computed properties for derived data
 - ✅ Always show loading and error states
 - ✅ Stick to Composition API throughout project
+- ✅ Always document non-obvious logic changes with comments
 
 ### API Integration
 

@@ -158,6 +158,13 @@ const handleLogout = () => {
   color: #0f172a;
 }
 
+/* Avatar-only on phones so the topbar actions fit next to the hamburger and title */
+@media (max-width: 640px) {
+  .profile-name {
+    display: none;
+  }
+}
+
 .chevron {
   color: #64748b;
   transition: transform 0.2s ease;

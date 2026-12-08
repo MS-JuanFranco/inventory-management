@@ -321,23 +321,8 @@ export default {
   padding: 0;
 }
 
-.card {
-  background: white;
-  border-radius: 12px;
-  padding: 1.5rem;
-  margin-bottom: 1.5rem;
-  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
-}
-
 .card-header {
   margin-bottom: 1.5rem;
-}
-
-.card-title {
-  font-size: 1.25rem;
-  font-weight: 600;
-  color: #0f172a;
-  margin: 0;
 }
 
 .reports-table {
@@ -472,17 +457,15 @@ export default {
   font-weight: 600;
 }
 
-.loading {
-  text-align: center;
-  padding: 3rem;
-  color: #64748b;
-}
+/* Phones: 12 monthly bars do not fit in 390px, so the chart keeps a readable
+   width and scrolls horizontally inside its card instead of widening the page. */
+@media (max-width: 767px) {
+  .chart-container {
+    overflow-x: auto;
+  }
 
-.error {
-  background: #fee2e2;
-  color: #991b1b;
-  padding: 1rem;
-  border-radius: 8px;
-  margin: 1rem 0;
+  .bar-chart {
+    min-width: 640px;
+  }
 }
 </style>
